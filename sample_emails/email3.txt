@@ -1,0 +1,1 @@
+INCOMING EMAIL: ["Your subscription has been confirmed."]
