@@ -1,1 +1,2 @@
 ollama
+chroma.db
